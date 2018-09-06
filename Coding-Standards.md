@@ -14,13 +14,9 @@ The minimum supported PHP version for PMST is 5.3.3, which is loosely in line wi
 ### 
 **CSS Best Practice**
 
-*   Use tools such as CSSLint to check your css [http://csslint.net/](http://csslint.net/) (it will hurt your feelings, but help you code better)
+*   Use tools such as CSSLint to check your css [http://csslint.net/](http://csslint.net/) (it will hurt your feelings, but help you code better) and [https://www.freeformatter.com/html-formatter.html](https://www.freeformatter.com/html-formatter.html) to html.
 *   avoid inline css at all costs
 *   use lowercase letters and dashes to separate multiple word classes
-*   always prefix your module class names that are specific to the module with modulename-, or module-submodulename-
-*   class out fieldsets & fieldnames such as .islandora-mods-description
-*   use the semantic approach to naming, like classes that illustrate a certain meaning of the element such as .main and .sidebar-one as opposed to presentational or structural naming methods like .right-bar .left-content
-*   utilize standard classes drupal uses, such as .odd, .even, .clearfix, .title, .element-invisible, .element-hidden, .tabs (see all of the system.*.css files in d7/modules/system/ for available class names)
 *   use multiple css selector classes in the same element, both generic and specific.. example panels/view output `<div class="panel-pane pane-views pane-slideshow">...</div>`
 
 ### 
