@@ -10,8 +10,8 @@
 | Post-conditions                                                                     | Possuir _Stakeholders_ cadastrados no projeto.                                                                                    |
 | **Main Flow**                                                             |                                                                                                                                  |
 | **Actor**                                                                 | **System**                                                                                                             |
-| 1-O Gerente de Projeto seleciona a opção de Registro de Stakeholder.  |                                                                                                                                  |
-|                                                                                   | 2. O sistema apresenta a tela de Registro de _Stakeholder_.                                                                     |
+| 1-O Gerente de Projeto seleciona a opção de Registro de Stakeholder. |                                                                                                                                  |
+|                                                                                   | 2. O sistema apresenta a tela de Registro de _Stakeholder_.|
 | 3. Selecionar disciplinas desejadas **(Imagem 2, passo 3)**                       |                                                                                                                                  |
 | 4. Priorizar disciplinas. **(Imagem 3, passo 4)**                                 |                                                                                                                                  |
 | 5. Selecionar o botão salvar. **(Imagem 3, passo 5)**                             |                                                                                                                                  |
