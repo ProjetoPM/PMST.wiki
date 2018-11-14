@@ -4,4 +4,5 @@
 - [[......]]
 
 Documentação do Projeto
-- [[Casos de Uso]]  
+- [[Diagrama de Caso de Uso]]  
+- [[Descrição de Casos de Uso]] 
