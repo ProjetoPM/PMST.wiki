@@ -2,15 +2,16 @@
 
 | UC0001- Registro de Stakeholder                                                       |                                                                                                                                  |
 |-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| Actors:                                                                   | Discente                                                                                                                         |
-| Summary:                                                                           | Este caso de uso descreve os passos necessários pelo discente para solicitar matricula.                                          |
+| Actors:                                                                   | Gerente de Projetos                                                                                                                         |
+| Summary:                                                                           | Este caso de uso tem como objetivo demonstrar os passos para realizar o cadastro e atualização dos dados dos _Stakeholders_ envolvidos no projeto. 
+                                          |
 |                                                                                   |                                                                                                                                  |
 | Pre-conditions                                                                     | Estar autenticado no sistema.                                                                                                    |
-| Post-conditions                                                                     | Solicitar matricula das disciplinas desejadas                                                                                    |
+| Post-conditions                                                                     | Possuir _Stakeholders_ cadastrados no projeto.                                                                                    |
 | **Main Flow**                                                             |                                                                                                                                  |
 | **Actor**                                                                 | **System**                                                                                                             |
-| 1. O discente seleciona a opção Solicitação de Matricula. **(Imagem 1, passo 1)** |                                                                                                                                  |
-|                                                                                   | 2. Exibir lista de turmas ofertadas. **(Imagem 2, passo 2)**                                                                     |
+| 1-O Gerente de Projeto seleciona a opção de Registro de Stakeholder.  |                                                                                                                                  |
+|                                                                                   | 2. O sistema apresenta a tela de Registro de _Stakeholder_.                                                                     |
 | 3. Selecionar disciplinas desejadas **(Imagem 2, passo 3)**                       |                                                                                                                                  |
 | 4. Priorizar disciplinas. **(Imagem 3, passo 4)**                                 |                                                                                                                                  |
 | 5. Selecionar o botão salvar. **(Imagem 3, passo 5)**                             |                                                                                                                                  |
