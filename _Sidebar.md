@@ -1,7 +1,7 @@
-### Documentation for developers
-Administrative
-- [[Contributor License Agreements]]
-- [[Git guidelines and best practices]]
+### Sobre o Projeto
 
-Coding Best Practices
-- [[Coding Standards]]  
+- [[Objetivo do Projeto]]
+- [[......]]
+
+Documentação do Projeto
+- [[Casos de Uso]]  
