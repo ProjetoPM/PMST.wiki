@@ -1,1 +1,0 @@
-Git guidelines and best practices
