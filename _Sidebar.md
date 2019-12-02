@@ -1,7 +1,6 @@
 ### Sobre o Projeto
 
-- [[Objetivo do Projeto]]
-- [[......]]
+- [[Introdução]]
 
 Documentação do Projeto
 - [[Diagrama de Caso de Uso]]  
