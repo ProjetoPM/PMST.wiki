@@ -25,34 +25,34 @@
 <tr><th>RF22</th><td>Cronograma</td><td>Implementado</td></tr>
 <tr><th>RF23</th><td>Plano de Gerenciamento das Aquisições</td><td>Implementado</td></tr>
 <tr><th>RF24</th><td>Especificação do Trabalho da Aquisição</td><td>Implementado</td></tr>
-<tr><th>RF25</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF26</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF27</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF28</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF29</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF30</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF31</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF32</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF33</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF34</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF35</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF36</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF37</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF38</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF39</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF40</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF41</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF42</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF43</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF44</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF45</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF46</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF47</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF48</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF49</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF50</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF51</th><td>Registro de usuário</td><td>Implementado</td></tr>
-<tr><th>RF52</th><td>Registro de usuário</td><td>Implementado</td></tr>
+<tr><th>RF25</th><td>Registro de Riscos</td><td>Implementado</td></tr>
+<tr><th>RF26</th><td>Plano de Gerenciamento de Qualidade</td><td>Implementado</td></tr>
+<tr><th>RF27</th><td>Plano de Melhoria dos Processos</td><td>Implementado</td></tr>
+<tr><th>RF28</th><td>Lista de Verificação de Qualidade</td><td>Implementado</td></tr>
+<tr><th>RF29</th><td>Solicitação de Mudança</td><td>Implementado</td></tr>
+<tr><th>RF30</th><td>Avaliação de Desempenho da Equipe</td><td>Implementado</td></tr>
+<tr><th>RF31</th><td>Avaliação de Desempenho do Trabalho</td><td>Implementado</td></tr>
+<tr><th>RF32</th><td>Relatório de Desempenho e Acompanhamento do Projeto</td><td>Implementado</td></tr>
+<tr><th>RF33</th><td>Termo de Aceite da Entrega</td><td>Implementado</td></tr>
+<tr><th>RF34</th><td>Documentação de Encerramento das Aquisições</td><td>Implementado</td></tr>
+<tr><th>RF35</th><td>Documentação de Encerramento de Fase do Projeto</td><td>Implementado</td></tr>
+<tr><th>RF36</th><td>Termo de Encerramento do Projeto</td><td>Implementado</td></tr>
+<tr><th>RF37</th><td>Registro das Questões</td><td>Implementado</td></tr>
+<tr><th>RF38</th><td>Histórico de Atividade</td><td>Implementado</td></tr>
+<tr><th>RF39</th><td>Gerenciamento de Avaliação (Professor)</td><td>Implementado</td></tr>
+<tr><th>RF40</th><td>Declaração do Escopo do Projeto</td><td>Implementado</td></tr>
+<tr><th>RF41</th><td>Termo de Nomeação da Equipe</td><td>Implementado</td></tr>
+<tr><th>RF42</th><td>Business Case</td><td>Implementado</td></tr>
+<tr><th>RF43</th><td>Plano de Gerenciamento de Benefícios</td><td>Implementado</td></tr>
+<tr><th>RF44</th><td>Quadro de Avisos</td><td>Implementado</td></tr>
+<tr><th>RF45</th><td>Lista de Atividades</td><td>Implementado</td></tr>
+<tr><th>RF46</th><td>Diagrama de Rede</td><td>Implementado</td></tr>
+<tr><th>RF47</th><td>Requisitos de Recursos das Atividades</td><td>Implementado</td></tr>
+<tr><th>RF48</th><td>Designação da Equipe e Calendário dos Recursos</td><td>Implementado</td></tr>
+<tr><th>RF49</th><td>Estimativa de Duração das Atividades</td><td>Parcialmente Implementado</td></tr>
+<tr><th>RF50</th><td>Estimativa de Custos das Atividades</td><td>Parcialmente Implementado</td></tr>
+<tr><th>RF51</th><td>Gerenciamento de Valor Agregado</td><td>Não Implementado</td></tr>
+<tr><th>RF52</th><td>Análise Quantitativa de Riscos</td><td>Implementado</td></tr>
 
 
 </table>
