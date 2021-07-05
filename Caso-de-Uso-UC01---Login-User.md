@@ -12,7 +12,12 @@
 </td></tr>
 <tr><th>Pós-condições: </th><td>A criação/atualização do plano de gerenciamento do cronograma no banco de dados.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
-<tr><th>Nome: </th><td>Maintain Schedule Management Plan (Schedule)</td></tr>
+<tr><th>Fluxo Principal: 1. O usuário clica em {Schedule Management Plan}.<br>
+2. O sistema apresenta a tela de cadastro pertencente a “Schedule Management Plan” conforme (RN1).<br>
+3. O usuário preenche os campos solicitados pelo sistema conforme a regra de negócio (RN2).<br>
+4. O usuário clica no botão {Save} para persistir os dados.<br>
+5. O sistema exibe mensagem conforme [MSG01].<br>
+</td></tr>
 
 
 
