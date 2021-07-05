@@ -5,5 +5,6 @@
 
 ###  Documentação do Projeto
 - [[Requisitos Funcionais]]
-- [[Diagrama de Caso de Uso]]  
-- [[Descrição de Casos de Uso]] 
+- [[Regras de Negócio]]
+- [[Mensagens]]
+- [[Descrição dos Atores]]
