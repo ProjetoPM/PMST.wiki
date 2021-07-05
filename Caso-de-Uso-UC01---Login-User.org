@@ -1,36 +1,12 @@
-| UC01 -  Login User                                                    |                                                                                                                                  |
-|-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| Actors:                                                                   | Gerente de Projetos                                                                                                                         |
-| Summary:                                                                           | Este caso de uso tem como objetivo demonstrar os passos para realizar o cadastro e atualização dos dados dos _Stakeholders_ envolvidos no projeto. 
-                                          |
-|                                                                                   |                                                                                                                                  |
-| Pre-conditions                                                                     | Estar autenticado no sistema.                                                                                                    |
-| Post-conditions                                                                     | Possuir _Stakeholders_ cadastrados no projeto.                                                                                    |
-| *Main Flow*                                                             |                                                                                                                                  |
-| *Actor*                                                                 | *System*                                                                                                            |
-| 1-O Gerente de Projeto seleciona a opção de Registro de /Stakeholder/; |                                                                                                                                  |
-|                                                                                   | 2. O sistema apresenta a tela de Registro de /Stakeholder/;|
-| 3. O Gerente de Projeto preenche o campo Nome;                        |                                                                                                                                  |
-| 4. O Gerente de Projeto preenche o campo Tipo;                                  |                                                                                                                                  |
-| 5. O Gerente de Projeto preenche o campo Papel Principal;                      
-|
-| 6. O Gerente de Projeto preenche o campo Organização;                                 |
-|
-| 7. O Gerente de Projeto preenche o campo Posição na Organização                            |                                                                    | 
-| 8. O Gerente de Projeto preenche o campo Email;                                  |                                          
-| 9. O Gerente de Projeto preenche o campo Responsabilidade;                                  |                                          
-| 10. O Gerente de Projeto preenche o campo Telefone;                                  |                                          
-| 11. O Gerente de Projeto preenche o campo Local de Trabalho;                                  | 
-| 12. O Gerente de Projeto preenche o campo Requisitos Essenciais;                                  | 
-| 13. O Gerente de Projeto preenche o campo Principais Expectativas;                                  |
-| 14. O Gerente de Projeto preenche o campo Fase de Maior Interesse;                                  |   
-| 15. O Gerente de Projeto preenche o campo Observações;                                  |
-|                                                                                        | 16. O sistema salva as atualizações feitas;|
-|   
-|                                          
-| *Business Rules*                                                        | 1. O Gerente de Projetos deve obrigatoriamente preencher o Nome e Email do Stakeholder. |                                                                                   
-|                                                                                   
-| *Alternative Flow - l: Cancelar Registro*                                 |                                                                                                                                  |
-| *Actor*                                                                 | *System*                                                                                                             |
-| 1.A qualquer momento o Gerente de Projetos poderá cancelar o registro de Stakeholder. |                                                                                                                                  |
-|                                                                                   | 2. Retorna ao estado inicial.     
+<table border="1" cellpadding="2">
+
+<caption>UC01 Login User</caption>
+
+
+
+<tr><th>Nome: </th><td>Maintain Schedule Management Plan (Schedule)</td></tr>
+<tr><th>Descrição: </th><td>O sistema deve permitir que o ator possa cadastrar, ler e alterar o plano de gerenciamento de cronograma.</td></tr>
+
+
+
+</table>
