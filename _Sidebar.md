@@ -1,6 +1,6 @@
+- [[Home]]
 ### Sobre o Projeto
 
-- [[home]]
 - [[Introdução]]
 
 Documentação do Projeto
