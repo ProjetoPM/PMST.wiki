@@ -6,3 +6,6 @@ Welcome to the PMST wiki!
 ## Documentação do Projeto
 * [Requisitos Funcionais](https://github.com/ProjetoPM/PMST/wiki/Requisitos-Funcionais)
 * [Regras de Negócio](https://github.com/ProjetoPM/PMST/wiki/Regras-de-Neg%C3%B3cio)
+* [Mensagens](https://github.com/ProjetoPM/PMST/wiki/Mensagens)
+
+
