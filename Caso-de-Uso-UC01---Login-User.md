@@ -18,6 +18,12 @@
 4. O usuário clica no botão {Save} para persistir os dados.<br>
 5. O sistema exibe mensagem conforme [MSG01].<br>
 </td></tr>
+<tr><th>Fluxo Alternativo: </th><td> No passo 2 do fluxo principal, caso já exista um cadastro de dados na tela  “Schedule Management Plan”, o sistema deve apresentar a tela com os campos preenchidos para edição.
+</td></tr>
+<tr><th>Fluxo Exceção 1: </th><td> Caso o usuário aperte o botão {Save}, tanto para criar um registro de dados quanto para atualizá-lo, se o sistema não validar a (RN3), o sistema deve apresentar mensagem de erro conforme [MSG02].
+</td></tr>
+<tr><th>Regras de Negócio: </th><td> RN1, RN2, RN3
+</td></tr>
 
 
 
