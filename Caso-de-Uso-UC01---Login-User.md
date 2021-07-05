@@ -10,8 +10,8 @@
 <tr><th>Nome: </th><td>Maintain Schedule Management Plan (Schedule)</td></tr>
 <tr><th>Nome: </th><td>Maintain Schedule Management Plan (Schedule)</td></tr>
 <tr><th>Nome: </th><td>Maintain Schedule Management Plan (Schedule)</td></tr>
-<tr><th>Nome: </th><td>Maintain Schedule Management Plan (Schedule)</td></tr>
-<caption>UC01 - Login User</caption>
+<tr><td>Maintain Schedule Management Plan (Schedule)</td></tr>
+
 <tr><th>Nome: </th><td>Maintain Schedule Management Plan (Schedule)</td></tr>
 
 
