@@ -15,7 +15,7 @@
 <tr><th>RF12</th><td>Maintain Communication Management (Communication)</td><td>Implementado</td></tr>
 <tr><th>RF13</th><td>Maintain Scope Management Plan (Scope)</td><td>Implementado</td></tr>
 <tr><th>RF14</th><td>Maintain Requirements Management Plan (Scope)</td><td>Implementado</td></tr>
-<tr><th>RF15</th><td>Maintain Schedule Management Plan (Schedule)</td><td>Implementado</td></tr>
+<tr><th>RF15</th><td>[Maintain Schedule Management Plan (Schedule)](https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC15--Maintain-Schedule-Management-Plan-(Schedule))</td><td>Implementado</td></tr>
 <tr><th>RF16</th><td>Maintain Cost Management Plan (Cost)</td><td>Implementado</td></tr>
 <tr><th>RF17</th><td>Maintain Risk Management Plan (Risk)</td><td>Implementado</td></tr>
 <tr><th>RF18</th><td>Maintain General Project Risk Checklist (Risk)</td><td>Implementado</td></tr>
