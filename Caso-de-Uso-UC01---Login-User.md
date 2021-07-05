@@ -6,9 +6,9 @@
 <tr><th>Prioridade: </th><td>Essencial</td></tr>
 <tr><th>Requisitos Não Funcionais Associados: </th><td></td></tr>
 <tr><th>Pré-condições: </th><td>
-* O usuário deve estar autenticado no sistema.
-* O usuário deve ter acessado um projeto já criado.
-* O usuário deve estar na tela “dashboard”.
+- O usuário deve estar autenticado no sistema.<br>
+- O usuário deve ter acessado um projeto já criado.<br>
+- O usuário deve estar na tela “dashboard”.<br>
 </td></tr>
 <tr><th>Pós-condições: </th><td>A criação/atualização do plano de gerenciamento do cronograma no banco de dados.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
