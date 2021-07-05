@@ -18,7 +18,7 @@
 <tr><th>RF15</th><td>Maintain Schedule Management Plan (Schedule)</td><td>Implementado</td></tr>
 <tr><th>RF16</th><td>Maintain Cost Management Plan (Cost)</td><td>Implementado</td></tr>
 <tr><th>RF17</th><td>Maintain Risk Management Plan (Risk)</td><td>Implementado</td></tr>
-<tr><th>RF18</th><td>Maintain General Project Risk Checklist (Risk)</td><td>Não Implementado</td></tr>
+<tr><th>RF18</th><td>Maintain General Project Risk Checklist (Risk)</td><td>Implementado</td></tr>
 <tr><th>RF19</th><td>Create Work Breakdown Structure (Scope)</td><td>Implementado</td></tr>
 <tr><th>RF20</th><td>Create Resource Breakdown Structure (Resource)</td><td>Implementado</td></tr>
 <tr><th>RF21</th><td>Maintain Resource Management Plan (Resource)</td><td>Implementado</td></tr>
