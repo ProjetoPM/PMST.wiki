@@ -1,5 +1,5 @@
 <table border="1" cellpadding="2">
-<caption>teste</caption>
+
 <tr><th>Número de Ordem</th><th>Ator</th><th>Definição</th></tr>
 
 <tr><th>1</th><td>Admin</td><td>Ator que tem acesso a todos os projetos.</td></tr>
