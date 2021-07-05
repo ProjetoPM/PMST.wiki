@@ -1,6 +1,4 @@
-
-***
- [[Home]]
+# [[Home]]
 ### Sobre o Projeto
 
 - [[Introdução]]
