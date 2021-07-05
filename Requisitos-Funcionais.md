@@ -45,7 +45,7 @@
 <tr><th>RF35</th><td>Maintain Phase Closure Statement (Integration)</td><td>Não Implementado</td></tr>
 <tr><th>RF36</th><td>Maintain Project Closure Term (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF37</th><td>Maintain Issue Log (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF38</th><td>Maintain Log Register</td><td>Não Implementado</td></tr>
+<tr><th>RF38</th><td>Maintain Log Register</td><td>Implementado</td></tr>
 <tr><th>RF39</th><td>Create Evaluation Management (Teacher)</td><td>Não Implementado</td></tr>
 <tr><th>RF40</th><td>Maintain Project Team Assignments (Resource)</td><td>Não Implementado</td></tr>
 <tr><th>RF41</th><td>Maintain Business Case (Integration)</td><td>Implementado</td></tr>
