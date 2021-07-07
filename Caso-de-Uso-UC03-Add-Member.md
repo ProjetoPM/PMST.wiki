@@ -19,9 +19,11 @@
 3. O usuário clica no botão {Add Member} para persistir os dados.<br>
 4. O sistema exibe mensagem conforme [MSG07]. <br>
 </td></tr>
-<tr><th>Fluxo Exceção 1: </th><td> Caso o usuário aperte o botão {Login} e o sistema não valide a (RN3), o sistema deve apresentar mensagem de erro conforme [MSG02].
+<tr><th>Fluxo Exceção 1: </th><td> Caso o usuário aperte o botão {Add Member}, se o sistema não validar a (RN3), o sistema deve apresentar mensagem de erro conforme [MSG02].
 </td></tr>
-<tr><th>Fluxo Exceção 2: </th><td> Caso o usuário aperte o botão {Login} e o sistema não reconheça os dados para autenticação, o sistema deve apresentar mensagem de erro conforme [MSG05].
+<tr><th>Fluxo Exceção 2: </th><td> Caso o usuário tente se adicionar no projeto, o sistema exibe mensagem conforme [MSG09].
+</td></tr>
+<tr><th>Fluxo Exceção 3: </th><td> Caso o usuário tente adicionar um usuário que não esteja cadastrado no sistema, o sistema exibe mensagem conforme [MSG10].
 </td></tr>
 <tr><th>Regras de Negócio: </th><td> RN1, RN3
 </td></tr>
