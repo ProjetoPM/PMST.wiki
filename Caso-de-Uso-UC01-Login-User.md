@@ -8,9 +8,8 @@
 <tr><th>Pré-condições: </th>O usuário deve estar registrado no sistema.
 O usuário deve estar na tela “Member Login”.
 <td>
-- O usuário deve estar registrado no sistema.
-- O usuário deve estar na tela “Member Login”.
-<br>
+- O usuário deve estar registrado no sistema.<br>
+- O usuário deve estar na tela “Member Login”.<br>
 </td></tr>
 <tr><th>Pós-condições: </th><td>A autenticação do usuário durante a sessão.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
