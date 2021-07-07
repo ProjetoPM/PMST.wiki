@@ -1,16 +1,14 @@
 <table border="1" cellpadding="2">
 
-<tr><th>Nome: </th><td>Login User</td></tr>
+<tr><th>Nome: </th><td>Register User</td></tr>
 <tr><th>Descrição: </th><td>O sistema deve permitir que o usuário efetue login no sistema.</td></tr>
 <tr><th>Atores: </th><td>Admin, Staff, Professor, Project Manager</td></tr>
 <tr><th>Prioridade: </th><td>Essencial</td></tr>
 <tr><th>Requisitos Não Funcionais Associados: </th><td>RNF/SEG-01, RNF/USA-01, RNF/USA-02</td></tr>
-<tr><th>Pré-condições: </th>O usuário deve estar registrado no sistema.
-O usuário deve estar na tela “Member Login”.
+<tr><th>Pré-condições: </th>
+- O usuário deve estar na tela “Create account”.
 <td>
-- O usuário deve estar autenticado no sistema.<br>
-- O usuário deve ter acessado um projeto já criado.<br>
-- O usuário deve estar na tela “dashboard”.<br>
+- A criação dos dados do usuário no banco de dados.<br>
 </td></tr>
 <tr><th>Pós-condições: </th><td>A autenticação do usuário durante a sessão.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
