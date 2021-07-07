@@ -14,9 +14,10 @@
 </td></tr>
 <tr><th>Pós-condições: </th><td>- O sistema dá a permissão de acesso escolhida para o usuário solicitado, com base no projeto selecionado.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
-<tr><th>Fluxo Principal: </th><td> 1. O usuário preenche os campos solicitados pelo sistema conforme (RN1).<br>
-2. O usuário clica no botão {Login} para ser autenticado no sistema.<br>
-3. O sistema direciona o usuário para a tela “Projects”.<br>
+<tr><th>Fluxo Principal: </th><td> 1. O usuário seleciona um projeto clicando no botão {Add Member}.<br>
+2. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1).<br>
+3. O usuário clica no botão {Add Member} para persistir os dados.<br>
+4. O sistema exibe mensagem conforme [MSG07]. <br>
 </td></tr>
 <tr><th>Fluxo Exceção 1: </th><td> Caso o usuário aperte o botão {Login} e o sistema não valide a (RN3), o sistema deve apresentar mensagem de erro conforme [MSG02].
 </td></tr>
