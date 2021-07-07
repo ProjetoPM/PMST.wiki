@@ -10,7 +10,7 @@
 - O usuário deve ter acessado um projeto já criado.<br>
 - O usuário deve estar na tela “dashboard”.<br>
 </td></tr>
-<tr><th>Pós-condições: </th><td>A criação/atualização do plano de gerenciamento do cronograma no banco de dados.</td></tr>
+<tr><th>Pós-condições: </th><td>- A criação/atualização do plano de gerenciamento do cronograma no banco de dados.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td> 1. O usuário clica em {Schedule Management Plan}.<br>
 2. O sistema apresenta a tela de cadastro pertencente a “Schedule Management Plan” conforme (RN1).<br>
