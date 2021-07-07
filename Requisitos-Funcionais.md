@@ -4,7 +4,7 @@
 <tr><th>RF01</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC01-Login-User">Login User</td><td>Implementado</td></tr>
 <tr><th>RF02</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC02-Register-User">Register User</td><td>Implementado</td></tr>
 <tr><th>RF03</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC03-Add-Member">Add Member</td><td>Implementado</td></tr>
-<tr><th>RF04</th><td>Register Project</td><td>Implementado</td></tr>
+<tr><th>RF04</th><td><a href="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC04-Register-Project">Register Project</td><td>Implementado</td></tr>
 <tr><th>RF05</th><td>Maintain Project Charter (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF06</th><td>Maintain Change Log (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF07</th><td>Maintain Requirement Documentation (Scope)</td><td>Implementado</td></tr>
