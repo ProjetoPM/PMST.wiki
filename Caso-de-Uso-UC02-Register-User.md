@@ -6,11 +6,10 @@
 <tr><th>Prioridade: </th><td>Essencial</td></tr>
 <tr><th>Requisitos Não Funcionais Associados: </th><td>RNF/SEG-01, RNF/USA-01, RNF/USA-02</td></tr>
 <tr><th>Pré-condições: </th>
-- O usuário deve estar na tela “Create account”.
 <td>
-- A criação dos dados do usuário no banco de dados.<br>
+- O usuário deve estar na tela “Create account”.
 </td></tr>
-<tr><th>Pós-condições: </th><td>A autenticação do usuário durante a sessão.</td></tr>
+<tr><th>Pós-condições: </th><td>- A criação dos dados do usuário no banco de dados.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td> 1. O usuário preenche os campos solicitados pelo sistema conforme (RN1).<br>
 2. O usuário clica no botão {Login} para ser autenticado no sistema.<br>
