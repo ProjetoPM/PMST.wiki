@@ -1,18 +1,18 @@
 
 <table border="1" cellpadding="2">
 
-<tr><th>Nome: </th><td>Login User</td></tr>
-<tr><th>Descrição: </th><td>O sistema deve permitir que o usuário efetue login no sistema.</td></tr>
-<tr><th>Atores: </th><td>Admin, Staff, Professor, Project Manager</td></tr>
+<tr><th>Nome: </th><td>Add Member</td></tr>
+<tr><th>Descrição: </th><td>O sistema deve permitir que o usuário adicione um membro no projeto correspondente, ou seja, um novo usuário terá acesso ao projeto.</td></tr>
+<tr><th>Atores: </th><td>Admin, Project Manager</td></tr>
 <tr><th>Prioridade: </th><td>Essencial</td></tr>
-<tr><th>Requisitos Não Funcionais Associados: </th><td>RNF/SEG-01, RNF/USA-01, RNF/USA-02</td></tr>
-<tr><th>Pré-condições: </th>O usuário deve estar registrado no sistema.
-O usuário deve estar na tela “Member Login”.
+<tr><th>Requisitos Não Funcionais Associados: </th><td></td></tr>
+<tr><th>Pré-condições: </th>
 <td>
-- O usuário deve estar registrado no sistema.<br>
-- O usuário deve estar na tela “Member Login”.<br>
+- O usuário deve estar autenticado no sistema.<br>
+- O usuário deve estar na tela “Projects”.<br>
+- O usuário deve estar cadastrado em um projeto. <br>
 </td></tr>
-<tr><th>Pós-condições: </th><td>- A autenticação do usuário durante a sessão.</td></tr>
+<tr><th>Pós-condições: </th><td>- O sistema dá a permissão de acesso escolhida para o usuário solicitado, com base no projeto selecionado.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td> 1. O usuário preenche os campos solicitados pelo sistema conforme (RN1).<br>
 2. O usuário clica no botão {Login} para ser autenticado no sistema.<br>
