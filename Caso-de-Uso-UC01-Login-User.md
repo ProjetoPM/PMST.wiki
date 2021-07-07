@@ -5,8 +5,7 @@
 <tr><th>Atores: </th><td>Admin, Staff, Professor, Project Manager</td></tr>
 <tr><th>Prioridade: </th><td>Essencial</td></tr>
 <tr><th>Requisitos Não Funcionais Associados: </th><td>RNF/SEG-01, RNF/USA-01, RNF/USA-02</td></tr>
-<tr><th>Pré-condições: </th>O usuário deve estar registrado no sistema.
-O usuário deve estar na tela “Member Login”.
+<tr><th>Pré-condições: </th>
 <td>
 - O usuário deve estar registrado no sistema.<br>
 - O usuário deve estar na tela “Member Login”.<br>
