@@ -11,7 +11,7 @@
 <tr><th>RF08</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC08-Maintain-Project-Scope-Statement">Maintain Project Scope Statement (Scope)</td><td>Implementado</td></tr>
 <tr><th>RF09</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC09-Maintain-Stakeholder-Register"> Maintain Stakeholder Register (Stakeholder)</td><td>Implementado</td></tr>
 <tr><th>RF10</th><td><a href="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC10-Maintain-Project-Management-Plan.">Maintain Project Management Plan (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF11</th><td>Maintain Stakeholder Engagement Plan (Stakeholder)</td><td>Implementado</td></tr>
+<tr><th>RF11</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC11-Maintain-Stakeholder-Engagement-Plan.">Maintain Stakeholder Engagement Plan (Stakeholder)</td><td>Implementado</td></tr>
 <tr><th>RF12</th><td>Maintain Communication Management (Communication)</td><td>Implementado</td></tr>
 <tr><th>RF13</th><td>Maintain Scope Management Plan (Scope)</td><td>Implementado</td></tr>
 <tr><th>RF14</th><td>Maintain Requirements Management Plan (Scope)</td><td>Implementado</td></tr>
