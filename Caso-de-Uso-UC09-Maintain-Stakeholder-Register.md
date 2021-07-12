@@ -1,6 +1,6 @@
 <table border="1" cellpadding="2">
 
-<tr><th>Nome: </th><td>Maintain Stakeholder Registert</td></tr>
+<tr><th>Nome: </th><td>Maintain Stakeholder Register</td></tr>
 <tr><th>Descrição: </th><td>O sistema deve permitir que o ator possa cadastrar, ler e alterar a declaração de escopo de um projeto.</td></tr>
 <tr><th>Atores: </th><td>Membro da equipe, administrador do projeto</td></tr>
 <tr><th>Prioridade: </th><td>Essencial</td></tr>
