@@ -16,18 +16,18 @@
 <tr><th>Fluxo Principal: </th><td> 1. O usuário clica em {Change Log}.<br>
 2. O sistema apresenta uma tabela com registros e o botão {New Register Change}.<br>
 3. O usuário clica no botão {New Register Change}.<br>
-4. O usuário clica no botão {Save} para persistir os dados. <br>
-5. O sistema exibe mensagem conforme [MSG01]. <br>
+4. O sistema apresenta uma tela de cadastro para um registro do log de mudanças. <br>
+5. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1). <br>
+6. O usuário clica no botão {Save} para persistir os dados. <br>
+7. O sistema exibe mensagem conforme [MSG01].<br>
 </td></tr>
-<tr><th>Fluxo Alternativo 1: </th><td>No passo 2 do fluxo principal, caso já exista um cadastro de dados na tela  “Project Charter” , o sistema deve apresentar a tela com os campos preenchidos para edição.
+<tr><th>Fluxo Alternativo 1: </th><td>No passo 3 do fluxo principal, caso já exista um registro de “Change Log” cadastrado, o sistema deve possibilitar que as seguintes ações aconteça, sobre a tabela com registros:<br>
+- O usuário clica no botão com o símbolo de um lápis pertencente a uma linha de registro,  e o sistema então, direciona-o a uma página com os campos preenchidos para edição.<br>
+- O usuário clica no botão com o símbolo de uma lixeira pertencente a uma linha de registro,  e o sistema então, remove o registro selecionado do projeto.<br>
 </td></tr>
-<tr><th>Fluxo Alternativo 2: </th><td>O sistema permite gerar um documento do registro gravado na tela “Project Charter” ao clicar no botão {To PDF}.
+<tr><th>Fluxo Exceção 1: </th><td>- O usuário clica no botão com o símbolo de uma lixeira pertencente a uma linha de registro,  e o sistema então, remove o registro selecionado do projeto.
 </td></tr>
-<tr><th>Fluxo Alternativo 3: </th><td>O sistema permite visualizar uma lista de Stakeholders do projeto ao clicar no botão {View Stakeholder List}
-</td></tr>
-<tr><th>Fluxo Exceção 1: </th><td>Caso o usuário aperte o botão {Save}, tanto para criar um registro de dados quanto para atualizá-lo, se o sistema não validar a (RN3), o sistema deve apresentar mensagem de erro conforme [MSG02].
-</td></tr>
-<tr><th>Regras de Negócio: </th><td> RN1, RN2, RN3
+<tr><th>Regras de Negócio: </th><td> RN1:
 </td></tr>
 
 
