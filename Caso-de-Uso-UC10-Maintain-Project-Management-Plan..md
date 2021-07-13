@@ -10,7 +10,7 @@
 - O usuário deve estar autenticado no sistema.<br>
 - O usuário deve ter acessado um projeto já criado.<br>
 </td></tr>
-<tr><th>Pós-condições: </th><td>- A criação/atualização do registro em “Project Management Plan”..</td></tr>
+<tr><th>Pós-condições: </th><td>- A criação/atualização do registro em “Project Management Plan”.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td> 1. O usuário clica em “Project Management Plan”.<br>
 2. O sistema apresenta a tela de cadastro pertencente ao "Project Management Plan” .
