@@ -40,7 +40,7 @@
 <tr><th>RF30</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC30-Maintain-Team-Performance-Assessments">Maintain Team Performance Assessments (Resource)</td><td>Implementado</td></tr>
 <tr><th>RF31</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC31-Maintain-Work-Performance-Reports">Maintain Work Performance Reports (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF32</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC32-Maintain-Project-Performance-and-Monitoring-Report">Maintain Project Performance and Monitoring Report (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF33</th><td>Maintain Deliverable Status (Integration)</td><td>Implementado</td></tr>
+<tr><th>RF33</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC33-Maintain-Deliverable-Status">Maintain Deliverable Status (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF34</th><td>Maintain Procurement Closing Documentation (Procurement)</td><td>Não Implementado</td></tr>
 <tr><th>RF35</th><td>Maintain Phase Closure Statement (Integration)</td><td>Não Implementado</td></tr>
 <tr><th>RF36</th><td>Maintain Project Closure Term (Integration)</td><td>Implementado</td></tr>
