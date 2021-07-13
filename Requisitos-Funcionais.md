@@ -48,12 +48,12 @@
 <tr><th>RF38</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC38-Maintain-Log-Register">Maintain Log Register</td><td>Implementado</td></tr>
 <tr><th>RF39</th><td>Create Evaluation Management (Teacher)</td><td>Não Implementado</td></tr>
 <tr><th>RF40</th><td>Maintain Project Team Assignments (Resource)</td><td>Não Implementado</td></tr>
-<tr><th>RF42</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC42-Maintain-Business-Case">Maintain Business Case (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF43</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC43-Maintain-Benefits-Management-Plan">Maintain Benefits Management Plan (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF44</th><td>Lesson Learned Register (Integration)</td><td>Não Implementado</td></tr>
-<tr><th>RF45</th><td>Quality Reports (Quality)</td><td>Não Implementado</td></tr>
-<tr><th>RF46</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC46-Maintain-Assumption-Log">Maintain Assumption Log (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF47</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC47-Type-Chat">Type Chat</td><td>Implementado</td></tr>
+<tr><th>RF41</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC42-Maintain-Business-Case">Maintain Business Case (Integration)</td><td>Implementado</td></tr>
+<tr><th>RF42</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC43-Maintain-Benefits-Management-Plan">Maintain Benefits Management Plan (Integration)</td><td>Implementado</td></tr>
+<tr><th>RF43</th><td>Lesson Learned Register (Integration)</td><td>Não Implementado</td></tr>
+<tr><th>RF44</th><td>Quality Reports (Quality)</td><td>Não Implementado</td></tr>
+<tr><th>RF45</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC46-Maintain-Assumption-Log">Maintain Assumption Log (Integration)</td><td>Implementado</td></tr>
+<tr><th>RF46</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC47-Type-Chat">Type Chat</td><td>Implementado</td></tr>
 
 
 
