@@ -32,7 +32,7 @@
 <tr><th>RF22.7</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC22.7-Maintain-Project-Calendars">Maintain Project Calendars</td><td>Implementado</td></tr>
 <tr><th>RF23</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC23-Maintain-Procurement-Management-Plan">Maintain Procurement Management Plan (Procurement)</td><td>Implementado</td></tr>
 <tr><th>RF24</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC24-Maintain-Procurement-Statement-of-the-Work">Maintain Procurement Statement of Work (Procurement)</td><td>Implementado</td></tr>
-<tr><th>RF25</th><td>Maintain Risk Register (Risk)</td><td>Implementado</td></tr>
+<tr><th>RF25</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC25-Maintain-Risk-Register">Maintain Risk Register (Risk)</td><td>Implementado</td></tr>
 <tr><th>RF26</th><td>Maintain Quality Management Plan (Quality)</td><td>Implementado</td></tr>
 <tr><th>RF27</th><td>Maintain Process Improvement Plan (Quality)</td><td>Não Implementado</td></tr>
 <tr><th>RF28</th><td>Maintain Quality Checklist (Quality)</td><td>Não Implementado</td></tr>
