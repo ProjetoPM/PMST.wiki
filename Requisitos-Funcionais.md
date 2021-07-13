@@ -14,7 +14,7 @@
 <tr><th>RF11</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC11-Maintain-Stakeholder-Engagement-Plan.">Maintain Stakeholder Engagement Plan (Stakeholder)</td><td>Implementado</td></tr>
 <tr><th>RF12</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC12-Maintain-Communication-Management">Maintain Communication Management (Communication)</td><td>Implementado</td></tr>
 <tr><th>RF13</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC13-Maintain-Scope-Management-Plan">Maintain Scope Management Plan (Scope)</td><td>Implementado</td></tr>
-<tr><th>RF14</th><td>Maintain Requirements Management Plan (Scope)</td><td>Implementado</td></tr>
+<tr><th>RF14</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC14-Maintain-Requirements-Management-Plan">Maintain Requirements Management Plan (Scope)</td><td>Implementado</td></tr>
 <tr><th>RF15</th><td><a href="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC15--Maintain-Schedule-Management-Plan-(Schedule)">Maintain Schedule Management Plan (Schedule)</a></td><td>Implementado</td></tr>
 <tr><th>RF16</th><td>Maintain Cost Management Plan (Cost)</td><td>Implementado</td></tr>
 <tr><th>RF17</th><td>Maintain Risk Management Plan (Risk)</td><td>Implementado</td></tr>
