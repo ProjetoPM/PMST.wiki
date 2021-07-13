@@ -1,6 +1,6 @@
 <table border="1" cellpadding="2">
 
-<tr><th>Nome: </th><td>Maintain Risk Register.</td></tr>
+<tr><th>Nome: </th><td>Maintain Maintain Business Case.</td></tr>
 <tr><th>Descrição: </th><td>O sistema deve permitir que o ator possa cadastrar, ler e alterar o plano de negócio de um projeto.</td></tr>
 <tr><th>Atores: </th><td>Membro da equipe, administrador do projeto</td></tr>
 <tr><th>Prioridade: </th><td>Essencial</td></tr>
