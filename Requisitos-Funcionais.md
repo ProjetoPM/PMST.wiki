@@ -37,7 +37,7 @@
 <tr><th>RF27</th><td>Maintain Process Improvement Plan (Quality)</td><td>Não Implementado</td></tr>
 <tr><th>RF28</th><td>Maintain Quality Checklist (Quality)</td><td>Não Implementado</td></tr>
 <tr><th>RF29</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC29-Maintain-Change-Request">Maintain Change Request (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF30</th><td>Maintain Team Performance Assessments (Resource)</td><td>Implementado</td></tr>
+<tr><th>RF30</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC30-Maintain-Team-Performance-Assessments">Maintain Team Performance Assessments (Resource)</td><td>Implementado</td></tr>
 <tr><th>RF31</th><td>Maintain Work Performance Reports (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF32</th><td>Maintain Project Performance and Monitoring Report (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF33</th><td>Maintain Deliverable Status (Integration)</td><td>Implementado</td></tr>
