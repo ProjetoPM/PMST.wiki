@@ -24,7 +24,7 @@
 <tr><th>RF21</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC21-Maintain-Resource-Management-Plan">Maintain Resource Management Plan (Resource)</td><td>Implementado</td></tr>
 <tr><th>RF22</th><td>Schedule</td><td>Implementado</td></tr>
 <tr><th>RF22.1</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC22.1-Maintain-Activity-List">Maintain Activity List (Schedule)</td><td>Implementado</td></tr>
-<tr><th>RF22.2</th><td>Maintain Project Schedule Network Diagram (Schedule)</td><td>Implementado</td></tr>
+<tr><th>RF22.2</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC22.2-Maintain-Project-Schedule-Network-Diagram">Maintain Project Schedule Network Diagram (Schedule)</td><td>Implementado</td></tr>
 <tr><th>RF22.3</th><td>Maintain Resource Requirements (Schedule)</td><td>Implementado</td></tr>
 <tr><th>RF22.4</th><td>Maintain Duration Estimates (Schedule)</td><td>Implementado</td></tr>
 <tr><th>RF22.5</th><td>Maintain Cost Estimates (Cost)</td><td>Implementado</td></tr>
