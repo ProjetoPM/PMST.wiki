@@ -14,7 +14,7 @@
 <tr><th>Pós-condições: </th><td>A criação/atualização de registros em “Project Schedule Network Diagram”.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td> 1. O usuário clica em “Project Schedule Network Diagram”.<br>
-2. O sistema apresenta uma tabela com registros de “Project Schedule Network Diagram”.
+2. O sistema apresenta uma tabela com registros de “Project Schedule Network Diagram”:
 <br>
 3. O usuário clica no botão com o símbolo de um lápis, o sistema carregará uma página, com os campos preenchidos (edição) ou não(criação).<br>
 4. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1).<br>
