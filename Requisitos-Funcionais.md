@@ -12,7 +12,7 @@
 <tr><th>RF09</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC09-Maintain-Stakeholder-Register"> Maintain Stakeholder Register (Stakeholder)</td><td>Implementado</td></tr>
 <tr><th>RF10</th><td><a href="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC10-Maintain-Project-Management-Plan.">Maintain Project Management Plan (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF11</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC11-Maintain-Stakeholder-Engagement-Plan.">Maintain Stakeholder Engagement Plan (Stakeholder)</td><td>Implementado</td></tr>
-<tr><th>RF12</th><td>Maintain Communication Management (Communication)</td><td>Implementado</td></tr>
+<tr><th>RF12</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC12-Maintain-Communication-Management">Maintain Communication Management (Communication)</td><td>Implementado</td></tr>
 <tr><th>RF13</th><td>Maintain Scope Management Plan (Scope)</td><td>Implementado</td></tr>
 <tr><th>RF14</th><td>Maintain Requirements Management Plan (Scope)</td><td>Implementado</td></tr>
 <tr><th>RF15</th><td><a href="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC15--Maintain-Schedule-Management-Plan-(Schedule)">Maintain Schedule Management Plan (Schedule)</a></td><td>Implementado</td></tr>
