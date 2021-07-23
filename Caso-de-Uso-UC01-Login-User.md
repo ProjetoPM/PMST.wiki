@@ -16,7 +16,7 @@
 2. O usuário clica no botão {Login} para ser autenticado no sistema.<br>
 3. O sistema direciona o usuário para a tela “Projects”.<br>
 </td></tr>
-<tr><th>Fluxo Exceção 1: </th><td> Caso o usuário aperte o botão {Login} e o sistema não valide a [[(RN3)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]], o sistema deve apresentar mensagem de erro conforme [MSG02].
+<tr><th>Fluxo Exceção 1: </th><td> Caso o usuário aperte o botão {Login} e o sistema não valide a [[(RN3)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]], o sistema deve apresentar mensagem de erro conforme [[[MSG02]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]].
 </td></tr>
 <tr><th>Fluxo Exceção 2: </th><td> Caso o usuário aperte o botão {Login} e o sistema não reconheça os dados para autenticação, o sistema deve apresentar mensagem de erro conforme [[[MSG05]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]].
 </td></tr>
