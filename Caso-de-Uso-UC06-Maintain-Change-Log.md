@@ -17,9 +17,9 @@
 2. O sistema apresenta uma tabela com registros e o botão {New Register Change}.<br>
 3. O usuário clica no botão {New Register Change}.<br>
 4. O sistema apresenta uma tela de cadastro para um registro do log de mudanças. <br>
-5. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1). <br>
+5. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]. <br>
 6. O usuário clica no botão {Save} para persistir os dados. <br>
-7. O sistema exibe mensagem conforme [MSG01].<br>
+7. O sistema exibe mensagem conforme [[[MSG01]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]].<br>
 </td></tr>
 <tr><th>Fluxo Alternativo 1: </th><td>No passo 3 do fluxo principal, caso já exista um registro de “Change Log” cadastrado, o sistema deve possibilitar que as seguintes ações aconteça, sobre a tabela com registros:<br>
 - O usuário clica no botão com o símbolo de um lápis pertencente a uma linha de registro,  e o sistema então, direciona-o a uma página com os campos preenchidos para edição.<br>
@@ -27,7 +27,7 @@
 </td></tr>
 <tr><th>Fluxo Exceção 1: </th><td>- O usuário clica no botão com o símbolo de uma lixeira pertencente a uma linha de registro,  e o sistema então, remove o registro selecionado do projeto.
 </td></tr>
-<tr><th>Regras de Negócio: </th><td> RN1:
+<tr><th>Regras de Negócio: </th><td> [[RN1|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]:
 </td></tr>
 
 
