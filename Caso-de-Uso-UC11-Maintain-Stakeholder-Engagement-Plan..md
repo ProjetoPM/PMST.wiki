@@ -16,13 +16,13 @@
 <tr><th>Fluxo Principal: </th><td> 1. O usuário clica em “Stakeholder Engagement Plan”.<br>
 2. O sistema apresenta uma tabela com registros de “Stakeholder Engagement Plan”<br>
 3. O usuário clica no botão com o símbolo de um lápis, o sistema carregará uma página, com os campos preenchidos (edição) ou não(criação).<br>
-4. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1).<br>
+4. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 5. O usuário clica no botão {Save} para persistir os dados.
 </td></tr>
 <tr><th>Fluxo Exceção 1: </th><td>No passo 5 do fluxo principal, caso o sistema não valide os campos obrigatórios ou regras de negócio, o sistema deve apresentar mensagem de erro.
 
 </td></tr>
-<tr><th>Regras de Negócio: </th><td> RN1:
+<tr><th>Regras de Negócio: </th><td> [[RN1|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]:
 </td></tr>
 
 
