@@ -16,7 +16,7 @@
 2. O sistema apresenta uma tabela com registros de “Communication Management” e o botão {New Communication Item}.<br>
 3. O usuário clica no botão {New Communication Item}.<br>
 4. O sistema apresenta a tela de cadastro pertencente a “Communication Management”.<br>
-5.O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1).<br>
+5.O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 6. O usuário clica no botão {Save} para persistir os dados.<br>
 </td></tr>
 <tr><th>Fluxo Alternativo 1: </th><td>No passo 3 do fluxo principal, caso já exista um registro de “Communication Management” cadastrado, o sistema deve possibilitar que as seguintes ações aconteça, sobre a tabela com registros:<br>
@@ -27,7 +27,7 @@
 </td></tr>
 <tr><th>Fluxo Exceção 1: </th><td>No passo 6 do fluxo principal, caso o sistema não valide os campos obrigatórios ou regras de negócio, o sistema deve apresentar mensagem de erro.
 </td></tr>
-<tr><th>Regras de Negócio: </th><td> RN1:
+<tr><th>Regras de Negócio: </th><td> [[RN1|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]:
 </td></tr>
 
 
