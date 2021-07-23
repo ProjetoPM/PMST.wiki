@@ -16,7 +16,7 @@
 <tr><th>RF13</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC13-Maintain-Scope-Management-Plan">Maintain Scope Management Plan (Scope)</td><td>Implementado</td></tr>
 <tr><th>RF14</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC14-Maintain-Requirements-Management-Plan">Maintain Requirements Management Plan (Scope)</td><td>Implementado</td></tr>
 <tr><th>RF15</th><td><a href="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC15--Maintain-Schedule-Management-Plan-(Schedule)">Maintain Schedule Management Plan (Schedule)</a></td><td>Implementado</td></tr>
-<tr><th>RF16</th><td><a href = ""https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC16-Maintain-Cost-Management-Plan>Maintain Cost Management Plan (Cost)</td><td>Implementado</td></tr>
+<tr><th>RF16</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC16-Maintain-Cost-Management-Plan">Maintain Cost Management Plan (Cost)</td><td>Implementado</td></tr>
 <tr><th>RF17</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC17-Maintain-Risk-Management-Plan">Maintain Risk Management Plan (Risk)</td><td>Implementado</td></tr>
 <tr><th>RF18</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC18-Maintain-General-Project-Risk-Checklist">Maintain General Project Risk Checklist (Risk)</td><td>Implementado</td></tr>
 <tr><th>RF19</th><td>Create Work Breakdown Structure (Scope)</td><td>Implementado</td></tr>
