@@ -12,7 +12,7 @@
 </td></tr>
 <tr><th>Pós-condições: </th><td>- A autenticação do usuário durante a sessão.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
-<tr><th>Fluxo Principal: </th><td> 1. O usuário preenche os campos solicitados pelo sistema conforme [[[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
+<tr><th>Fluxo Principal: </th><td> 1. O usuário preenche os campos solicitados pelo sistema conforme [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 2. O usuário clica no botão {Login} para ser autenticado no sistema.<br>
 3. O sistema direciona o usuário para a tela “Projects”.<br>
 </td></tr>
