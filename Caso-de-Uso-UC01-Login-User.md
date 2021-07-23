@@ -20,7 +20,7 @@
 </td></tr>
 <tr><th>Fluxo Exceção 2: </th><td> Caso o usuário aperte o botão {Login} e o sistema não reconheça os dados para autenticação, o sistema deve apresentar mensagem de erro conforme [[[MSG05]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]].
 </td></tr>
-<tr><th>Regras de Negócio: </th><td> RN1, RN3
+<tr><th>Regras de Negócio: </th><td> [[RN1|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]], [[RN3|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]
 </td></tr>
 
 
