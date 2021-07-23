@@ -18,7 +18,7 @@
 </td></tr>
 <tr><th>Fluxo Exceção 1: </th><td> Caso o usuário aperte o botão {Login} e o sistema não valide a (RN3), o sistema deve apresentar mensagem de erro conforme [MSG02].
 </td></tr>
-<tr><th>Fluxo Exceção 2: </th><td> Caso o usuário aperte o botão {Login} e o sistema não reconheça os dados para autenticação, o sistema deve apresentar mensagem de erro conforme [[MSG05|https://github.com/ProjetoPM/PMST/wiki/Mensagens]].
+<tr><th>Fluxo Exceção 2: </th><td> Caso o usuário aperte o botão {Login} e o sistema não reconheça os dados para autenticação, o sistema deve apresentar mensagem de erro conforme [[[MSG05|https://github.com/ProjetoPM/PMST/wiki/Mensagens]]].
 </td></tr>
 <tr><th>Regras de Negócio: </th><td> RN1, RN3
 </td></tr>
