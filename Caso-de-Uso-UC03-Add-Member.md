@@ -15,17 +15,17 @@
 <tr><th>Pós-condições: </th><td>- O sistema dá a permissão de acesso escolhida para o usuário solicitado, com base no projeto selecionado.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td> 1. O usuário seleciona um projeto clicando no botão {Add Member}.<br>
-2. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1).<br>
+2. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 3. O usuário clica no botão {Add Member} para persistir os dados.<br>
-4. O sistema exibe mensagem conforme [MSG07]. <br>
+4. O sistema exibe mensagem conforme [[[MSG07]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]]. <br>
 </td></tr>
-<tr><th>Fluxo Exceção 1: </th><td> Caso o usuário aperte o botão {Add Member}, se o sistema não validar a (RN3), o sistema deve apresentar mensagem de erro conforme [MSG02].
+<tr><th>Fluxo Exceção 1: </th><td> Caso o usuário aperte o botão {Add Member}, se o sistema não validar a [[(RN3)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]], o sistema deve apresentar mensagem de erro conforme [[[MSG02]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]].
 </td></tr>
-<tr><th>Fluxo Exceção 2: </th><td> Caso o usuário tente se adicionar no projeto, o sistema exibe mensagem conforme [MSG09].
+<tr><th>Fluxo Exceção 2: </th><td> Caso o usuário tente se adicionar no projeto, o sistema exibe mensagem conforme [[[MSG09]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]].
 </td></tr>
-<tr><th>Fluxo Exceção 3: </th><td> Caso o usuário tente adicionar um usuário que não esteja cadastrado no sistema, o sistema exibe mensagem conforme [MSG10].
+<tr><th>Fluxo Exceção 3: </th><td> Caso o usuário tente adicionar um usuário que não esteja cadastrado no sistema, o sistema exibe mensagem conforme [[[MSG10]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]].
 </td></tr>
-<tr><th>Regras de Negócio: </th><td> RN1, RN3
+<tr><th>Regras de Negócio: </th><td> [[RN1|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]], [[RN3|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]
 </td></tr>
 
 
