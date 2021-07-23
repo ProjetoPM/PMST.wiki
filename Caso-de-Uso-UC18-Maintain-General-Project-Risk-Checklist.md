@@ -16,13 +16,13 @@
 2. O sistema apresenta a tela de cadastro pertencente a “General Project Risk Checklist”.<br>
 3. O usuário preenche os campos apresentados pelo sistema.<br>
 4. O usuário clica no botão {Save} para persistir os dados.<br>
-5. O sistema exibe mensagem conforme [MSG01].<br>
+5. O sistema exibe mensagem conforme [[[MSG01]|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 </td></tr>
 <tr><th>Fluxo Alternativo 1: </th><td>Na etapa 2 do fluxo principal, caso o usuário acesse esta tela pela primeira vez ou tenha apagado todos os registros anteriormente, o sistema apresenta registros padrões para que o usuário crie ou atualize os registros.
 </td></tr>
 <tr><th>Fluxo Exceção 1: </th><td>No fluxo principal 4, caso o sistema não valide os campos obrigatórios ou regras de negócio, o sistema deve apresentar mensagem de erro.
 </td></tr>
-<tr><th>Regras de Negócio: </th><td> RN1:
+<tr><th>Regras de Negócio: </th><td> [[RN1|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]:
 </td></tr>
 
 
