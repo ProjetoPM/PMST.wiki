@@ -14,13 +14,13 @@
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td> 1. O usuário clica no botão {Create New Project} .<br>
 2. O sistema direciona o usuário para a tela “New  Project”.<br>
-3. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1).<br>
+3. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 4. O usuário clica no botão {Save} para persistir os dados. <br>
-5. O sistema exibe mensagem conforme [MSG11]. <br>
+5. O sistema exibe mensagem conforme [[[MSG11]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]]. <br>
 </td></tr>
-<tr><th>Fluxo Exceção 1: </th><td>Caso o usuário aperte o botão {Save} e o sistema não valide a (RN3), o sistema deve apresentar mensagem de erro conforme [MSG02].
+<tr><th>Fluxo Exceção 1: </th><td>Caso o usuário aperte o botão {Save} e o sistema não valide a [[(RN3)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]], o sistema deve apresentar mensagem de erro conforme [[[MSG02]|https://github.com/ProjetoPM/PMST/wiki/Mensagens]].
 </td></tr>
-<tr><th>Regras de Negócio: </th><td> RN1, RN3
+<tr><th>Regras de Negócio: </th><td> [[RN1|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]], [[RN3|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]
 </td></tr>
 
 
