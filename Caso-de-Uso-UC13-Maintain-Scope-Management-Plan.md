@@ -15,14 +15,14 @@
 <tr><th>Fluxo Principal: </th><td> 1. O usuário clica em “Scope Management Plan”.<br>
 2. O sistema apresenta a tela de cadastro pertencente a “Scope Management Plan” .
 <br>
-3. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1).<br>
+3. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 4. O usuário clica no botão {Save} para persistir os dados.<br>
 </td></tr>
 <tr><th>Fluxo Alternativo 1: </th><td>O sistema deve permitir upload de imagens que vão pertencer a “Scope Management Plan” . Para tal ação, o usuário deve acessar a funcionalidade {Attachment Upload (Images)} no final da página, e assim, preencher o campo correspondente, selecionar um arquivo de imagem, e clicar no botão {Submit} para salvar o arquivo.
 </td></tr>
 <tr><th>Fluxo Exceção 1: </th><td>No fluxo principal 4, caso o sistema não valide os campos obrigatórios ou regras de negócio, o sistema deve apresentar mensagem de erro.
 </td></tr>
-<tr><th>Regras de Negócio: </th><td> RN1:
+<tr><th>Regras de Negócio: </th><td> [[RN1|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]:
 </td></tr>
 
 
