@@ -55,11 +55,11 @@
 <tr><th>RF45</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC46-Maintain-Assumption-Log">Maintain Assumption Log (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF46</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC47-Type-Chat">Type Chat</td><td>Implementado</td></tr>
 <tr><th>RF48</th><td>Data Export</td><td>Não Implementado</td></tr>
-<tr><th>RF49</th><td>Document Signing</td><td>Não Implementado</td></tr>
+<tr><th>RF49</th><td>Feedback to Operations</td><td>Não Implementado</td></tr>
 <tr><th>RF50</th><td>Maintain Final Report (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF51</th><td>Maintain Project Phase List (Schedule)</td><td>Não Implementado</td></tr>
 <tr><th>RF52</th><td>Character Counter</td><td>Não Implementado</td></tr>
-<tr><th>RF53</th><td>Feedback to Operations</td><td>Não Implementado</td></tr>
+
 
 
 
