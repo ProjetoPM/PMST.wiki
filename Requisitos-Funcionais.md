@@ -56,7 +56,7 @@
 <tr><th>RF46</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC47-Type-Chat">Type Chat</td><td>Implementado</td></tr>
 <tr><th>RF48</th><td>Evaluation of Document Components</td><td>Não Implementado</td></tr>
 <tr><th>RF49</th><td>Document Signing</td><td>Não Implementado</td></tr>
-<tr><th>RF50</th><td>Maintain Final Report (Integration)</td><Implementado/tr>
+<tr><th>RF50</th><td>Maintain Final Report (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF51</th><td>Maintain Project Phase List (Schedule)</td><td>Não Implementado</td></tr>
 
 
