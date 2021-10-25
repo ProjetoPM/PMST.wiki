@@ -59,6 +59,7 @@
 <tr><th>RF50</th><td>Maintain Final Report (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF51</th><td>Maintain Project Phase List (Schedule)</td><td>Não Implementado</td></tr>
 <tr><th>RF52</th><td>Character Counter</td><td>Não Implementado</td></tr>
+<tr><th>RF53</th><td>Retractable Side Menu</td><td>Não Implementado</td></tr>
 
 
 
