@@ -7,6 +7,8 @@
 <tr><th>RNF/USA-04</th><td>O Sistema deve permitir que todos os usuários possam trocar o idioma do sistema.</td></tr>
 <tr><th>RNF/USA-05</th><td> Todas as operações realizadas por um usuário no sistema recebem um retorno, sendo este retorno, uma mensagem dizendo se a operação foi ou não realizada com sucesso.</td></tr>
 <tr><th>RNF/USA-06</th><td>Todos os componentes de um documento que requer entradas de texto, por parte dos usuários, têm um contador de caracteres.</td></tr>
+<tr><th>RNF/USA-07</th><td>Todos os usuários podem conferir o histórico de operações realizadas no sistema.</td></tr>
+ 
 
 <!-- 
 <tr><th>RF39</th><td>Language Choice</td><td>Não Implementado</td></tr>
