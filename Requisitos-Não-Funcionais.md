@@ -8,6 +8,7 @@
 <tr><th>RNF/USA-05</th><td> Todas as operações realizadas por um usuário no sistema recebem um retorno, sendo este retorno, uma mensagem dizendo se a operação foi ou não realizada com sucesso.</td></tr>
 <tr><th>RNF/USA-06</th><td>Todos os componentes de um documento que requer entradas de texto, por parte dos usuários, têm um contador de caracteres.</td></tr>
 <tr><th>RNF/USA-07</th><td>Todos os usuários podem conferir o histórico de operações realizadas no sistema.</td></tr>
+<tr><th>RNF/USA-08</th><td>O menu lateral do sistema pode ser retraído e tem links de acesso para todas as principais funcionalidades do sistemas.</td></tr>
  
 
 <!-- 
