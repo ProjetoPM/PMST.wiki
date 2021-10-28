@@ -1,14 +1,3 @@
-
-# Usabilidade
-Identificação
-Descrição
-
-A interface gráfica do sistema deverá ser intuitiva.
-RNF/USA-02
-.
-RNF/USA-03
-
-
 <table border="1" cellpadding="2">
 <tr><th>Código</th><th>Descrição do Requisito</th></tr>
 
