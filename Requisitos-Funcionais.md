@@ -34,24 +34,24 @@
 <tr><th>RF24</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC24-Maintain-Procurement-Statement-of-the-Work">Maintain Procurement Statement of Work (Procurement)</td><td>Implementado</td></tr>
 <tr><th>RF25</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC25-Maintain-Risk-Register">Maintain Risk Register (Risk)</td><td>Implementado</td></tr>
 <tr><th>RF26</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC26-Maintain-Quality-Management-Plan">Maintain Quality Management Plan (Quality)</td><td>Implementado</td></tr>
-<tr><th>RF27</th><td>Document Review</td><td>Não Implementado</td></tr>
-<tr><th>RF28</th><td>Maintain Quality Checklist (Quality)</td><td>Não Implementado</td></tr>
+<tr><th>RF27</th><td>Document Review</td><td>Implementado</td></tr>
+<tr><th>RF28</th><td>Maintain Quality Checklist (Quality)</td><td>Implementado</td></tr>
 <tr><th>RF29</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC29-Maintain-Change-Request">Maintain Change Request (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF30</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC30-Maintain-Team-Performance-Assessments">Maintain Team Performance Assessments (Resource)</td><td>Implementado</td></tr>
 <tr><th>RF31</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC31-Maintain-Work-Performance-Reports">Maintain Work Performance Reports (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF32</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC32-Maintain-Project-Performance-and-Monitoring-Report">Maintain Project Performance and Monitoring Report (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF33</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC33-Maintain-Deliverable-Status">Maintain Deliverable Status (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF34</th><td>Maintain Procurement Closing Documentation (Procurement)</td><td>Não Implementado</td></tr>
+<tr><th>RF34</th><td>Maintain Procurement Closing Documentation (Procurement)</td><td>Implementado</td></tr>
 <tr><th>RF35</th><td>Maintain Phase Closure Statement (Integration)</td><td>Não Implementado</td></tr>
 <tr><th>RF36</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC36-Maintain-Project-Closure-Term">Maintain Project Closure Term (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF37</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC37-Maintain-Issue-Log">Maintain Issue Log (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF38</th><td>Data Export</td><td>Não Implementado</td></tr>
+<tr><th>RF38</th><td>Data Export</td><td>Implementado</td></tr>
 <tr><th>RF39</th><td>Maintain Project Phase List (Schedule)</td><td>Não Implementado</td></tr>
-<tr><th>RF40</th><td>Evaluation of Document Components</td><td>Não Implementado</td></tr>
+<tr><th>RF40</th><td>Evaluation of Document Components</td><td>Implementado</td></tr>
 <tr><th>RF41</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC42-Maintain-Business-Case">Maintain Business Case (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF42</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC43-Maintain-Benefits-Management-Plan">Maintain Benefits Management Plan (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF43</th><td>Maintain Lesson Learned Register (Integration)</td><td>Não Implementado</td></tr>
-<tr><th>RF44</th><td>Maintain Quality Reports (Quality)</td><td>Não Implementado</td></tr>
+<tr><th>RF43</th><td>Maintain Lesson Learned Register (Integration)</td><td>Implementado</td></tr>
+<tr><th>RF44</th><td>Maintain Quality Reports (Quality)</td><td>Implementado</td></tr>
 <tr><th>RF45</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC46-Maintain-Assumption-Log">Maintain Assumption Log (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF46</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC47-Type-Chat">Type Chat</td><td>Implementado</td></tr>
 <tr><th>RF47</th><td>Maintain Final Report (Integration)</td><td>Implementado</td></tr>
@@ -59,12 +59,12 @@
 
 
 
-<!-- 
-<tr><th>RF39</th><td>Language Choice</td><td>Não Implementado</td></tr>
+<!-- transversais
+<tr><th>RF39</th><td>Language Choice</td><td>Implementado</td></tr>
 
-<tr><th>RF49</th><td>Feedback to Operations</td><td>Não Implementado</td></tr>
-<tr><th>RF52</th><td>Character Counter</td><td>Não Implementado</td></tr>
-<tr><th>RF53</th><td>Retractable Side Menu</td><td>Não Implementado</td></tr>
+<tr><th>RF49</th><td>Feedback to Operations</td><td>Implementado</td></tr>
+<tr><th>RF52</th><td>Character Counter</td><td>Implementado</td></tr>
+<tr><th>RF53</th><td>Retractable Side Menu</td><td>Implementado</td></tr>
  -->
 
 </table>
