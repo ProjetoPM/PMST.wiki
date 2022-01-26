@@ -19,6 +19,9 @@
 </td></tr>
 <tr><th>Fluxo Exceção 1: </th><td>No fluxo principal 4, caso o sistema não valide os campos obrigatórios ou regras de negócio, o sistema deve apresentar mensagem de erro.
 </td></tr>
+<tr><th>Fluxo Exceção 2: </th><td>No fluxo principal 4, caso o arquivo seja incompatível, o sistema deve exibir uma mensagem de erro.
+</td></tr>
+
 <tr><th>Regras de Negócio: </th><td> [[RN1|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]]:
 </td></tr>
 
