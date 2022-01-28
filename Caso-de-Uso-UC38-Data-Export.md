@@ -14,7 +14,7 @@
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td>
 1. O usuário clica em {Export Overleaf}.<br>
-2. O usuário seleciona as áreas de conhecimento que deseja exportar dados.
+2. O usuário seleciona as áreas de conhecimento que deseja exportar dados.<br>
 3. o Sistema exporta os dados para o overleaf
 </td></tr><br>
 </td></tr>
