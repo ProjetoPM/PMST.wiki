@@ -24,5 +24,4 @@
 <tr><th>Regras de Negócio: </th><td> RN1
 </td></tr>
 
-
 </table>
