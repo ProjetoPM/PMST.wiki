@@ -1,6 +1,6 @@
 <table border="1" cellpadding="2">
 
-<tr><th>Nome: </th><td>Maintain Learned Register</td></tr>
+<tr><th>Nome: </th><td>Maintain Lesson Learned Register</td></tr>
 <tr><th>Descrição: </th><td>O sistema deve permitir que o ator possa cadastrar, ler, alterar e remover reportes de qualidade de um projeto.</td></tr>
 <tr><th>Atores: </th><td>Membro da equipe, administrador do projeto</td></tr>
 <tr><th>Prioridade: </th><td>Essencial</td></tr>
