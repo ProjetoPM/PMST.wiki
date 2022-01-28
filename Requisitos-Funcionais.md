@@ -45,7 +45,7 @@
 <tr><th>RF35</th><td>Maintain Phase Closure Statement (Integration)</td><td>Não Implementado</td></tr>
 <tr><th>RF36</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC36-Maintain-Project-Closure-Term">Maintain Project Closure Term (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF37</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC37-Maintain-Issue-Log">Maintain Issue Log (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF38</th><td>Data Export</td><td>Implementado</td></tr>
+<tr><th>RF38</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC38-data-export">Data Export</td><td>Implementado</td></tr>
 <tr><th>RF39</th><td>Maintain Project Phase List (Schedule)</td><td>Não Implementado</td></tr>
 <tr><th>RF40</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC40-Evaluation-of-Document-Components">Evaluation of Document Components</td><td>Implementado</td></tr>
 <tr><th>RF41</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC41-Maintain-Business-Case">Maintain Business Case (Integration)</td><td>Implementado</td></tr>
