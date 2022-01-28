@@ -17,7 +17,7 @@
 2. O sistema apresenta uma tabela com registros de “Quality Reports” e o botão {New Quality Reports}.<br>
 3. O usuário clica no botão {New Quality Reports}.<br>
 4. O sistema apresenta a tela de cadastro pertencente a “Quality Reports”.<br>
-5. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio (RN1).<br>
+5. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 6. O usuário clica no botão {Save} para persistir os dados.<br> 
 </td></tr>
 <tr><th>Fluxo Alternativo 1: </th><td>No passo 3 do fluxo principal, caso já exista um registro de “Quality Reports” cadastrado, o sistema deve possibilitar que as seguintes ações aconteça, sobre a tabela com registros:<br>
