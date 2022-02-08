@@ -24,8 +24,6 @@
 - O usuário clica no botão com o símbolo de um lápis pertencente a uma linha de registro,  e o sistema então, direciona-o a uma página com os campos preenchidos para edição.<br>
 - O usuário clica no botão com o símbolo de uma lixeira pertencente a uma linha de registro,  e o sistema então, remove o registro selecionado do projeto.<br>
 </td></tr>
-<tr><th>Fluxo Alternativo 2: </th><td>O sistema deve permitir upload de imagens que vão pertencer a “Project Performance and Monitoring Report” . Para tal ação, o usuário deve acessar a funcionalidade {Attachment Upload (Images)} no final da página, e assim, preencher o campo correspondente, selecionar um arquivo de imagem, e clicar no botão {Submit} para salvar o arquivo.<br>
-</td></tr>
 <tr><th>Fluxo Exceção 1: </th><td>No passo 6 do fluxo principal, caso o sistema não valide os campos obrigatórios ou regras de negócio, o sistema deve apresentar mensagem de erro.
 </td></tr>
 <tr><th>Regras de Negócio: </th><td> RN1:
