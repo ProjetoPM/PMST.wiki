@@ -9,6 +9,7 @@
 <td>
 - O usuário deve estar autenticado no sistema.<br>
 - O usuário deve ter acessado um projeto já criado.<br>
+- Para ativar a funcionalidade, ou seja, avaliar o aluno e permitir que ele responda, é preciso que seja acessado um projeto com a função de administrador.
 </td></tr>
 <tr><th>Pós-condições: </th><td>- A criação/atualização de uma avaliação de um documento.
 -Sinalização de componentes avaliados em vermelho ou em verde caso essa avaliação seja checada por gerentes de projeto</td></tr>
