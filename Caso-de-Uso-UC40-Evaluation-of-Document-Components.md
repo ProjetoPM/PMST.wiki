@@ -10,6 +10,7 @@
 - O usuário deve estar autenticado no sistema.<br>
 - O usuário deve ter acessado um projeto já criado.<br>
 - Para ativar a funcionalidade, ou seja, avaliar o aluno e permitir que ele responda, é preciso que seja acessado um projeto com a função de professor.
+- Só é possível fazer comentários sobre um campo de um documento quando este já esta preenchido.
 </td></tr>
 <tr><th>Pós-condições: </th><td>- A criação/atualização de uma avaliação de um documento.
 -Sinalização de componentes avaliados em vermelho ou em verde caso essa avaliação seja checada por gerentes de projeto</td></tr>
@@ -25,7 +26,7 @@
 <tr><th>Regras de Negócio: </th><td> RN1
 </td></tr>
 </td></tr>
-<tr><th>Observações: </th><td> Esta funcionalidade esta mais estável nas telas que pertencem a iniciação e planejamento, ou seja, acesse o painel do sistema ou dashboard e confira os cards que estão abaixo de iniciação e planejamento.
+<tr><th>Observações: </th><td> Esta funcionalidade esta mais estável nas telas que pertencem a iniciação e planejamento, ou seja, acesse o painel do sistema ou dashboard e confira os cards que estão abaixo de iniciação e planejamento. 
 </td></tr>
 
 </table>
