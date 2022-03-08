@@ -25,7 +25,7 @@
 <tr><th>Regras de Negócio: </th><td> RN1
 </td></tr>
 </td></tr>
-<tr><th>Observações: Esta funcionalidade esta mais estável nas telas que pertencem a iniciação e planejamento</th><td> RN1
+<tr><th>Observações: </th><td> Esta funcionalidade esta mais estável nas telas que pertencem a iniciação e planejamento
 </td></tr>
 
 </table>
