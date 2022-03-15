@@ -1,1 +1,6 @@
-* [Login User](https://github.com/ProjetoPM/PMST/wiki/LoginUser)
+* [Login User](https://github.com/ProjetoPM/PMST/wiki/Login-User)
+* [Register User](https://github.com/ProjetoPM/PMST/wiki/Register-User)
+* [Add Member](https://github.com/ProjetoPM/PMST/wiki/Add-Member)
+* [Register Project](https://github.com/ProjetoPM/PMST/wiki/Register-Project)
+* [Project Charter](https://github.com/ProjetoPM/PMST/wiki/Project-Charter)
+* [Change Log](https://github.com/ProjetoPM/PMST/wiki/Change-Log)
