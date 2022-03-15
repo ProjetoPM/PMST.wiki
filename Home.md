@@ -9,5 +9,6 @@ Welcome to the PMST wiki!
 * [Regras de Negócio](https://github.com/ProjetoPM/PMST/wiki/Regras-de-Neg%C3%B3cio)
 * [Mensagens](https://github.com/ProjetoPM/PMST/wiki/Mensagens)
 * [Descrição dos Atores](https://github.com/ProjetoPM/PMST/wiki/Descri%C3%A7%C3%A3o-dos-Atores)
+* [Views](https://github.com/ProjetoPM/PMST/wiki/Views)
 
 
