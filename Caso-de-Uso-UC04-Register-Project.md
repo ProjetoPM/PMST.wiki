@@ -8,6 +8,7 @@
 <tr><th>Pré-condições: </th>
 <td>
 - O usuário deve estar autenticado no sistema.<br>
+- O usário deve estar em um “workspace”.<br>
 - O usuário deve estar na tela “Projects”.<br>
 </td></tr>
 <tr><th>Pós-condições: </th><td>- A criação de um projeto no banco de dados.</td></tr>
