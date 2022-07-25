@@ -16,20 +16,20 @@
 <tr><th>Pós-condições: </th><td>- A criação/atualização do registro em “Weekly Report”.</td></tr>
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td>
-1. O usuário clica em “Weely Evaluation”<br>
-2. O sistema apresenta a tela “Weekly Evaluation”<br>
-3. O usuário clica em "New Evaluation "<br>
+1. O usuário clica em “Weely Report”<br>
+2. O sistema apresenta a tela “Weekly Report”<br>
+3. O usuário clica em "New Report"<br>
 4. O sistema apresenta os campos de preenchimento. <br>
 5. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
-6. O usuário clica no botão {Save} para persistir os dados conforme [[(RN5)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
+6. O usuário clica no botão {Save} para persistir os dados conforme [[(RN5 e RN6)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 7. O usuário é redirecionado para a listagem de submissões realizadas.
 </td></tr>
-<tr><th>Fluxo Alternativo 1: </th><td>No passo 1 do fluxo principal, caso já exista cadastros de “Weekly Report” , o sistema listará as avaliações e suas informações.
+<tr><th>Fluxo Alternativo 1: </th><td>No passo 1 do fluxo principal, caso já exista cadastros de “Weekly Report” , o sistema listará as submissões e suas informações.
 </td></tr>
-<tr><th>Fluxo Alternativo 2: </th><td>No passo 1 do fluxo principal, caso já exista cadastros de “Weekly Evaluation” , o sistema listará as avaliações e suas informações.<br>
+<tr><th>Fluxo Alternativo 2: </th><td>No passo 1 do fluxo principal, caso já exista cadastros de “Weekly Report” , o sistema listará as avaliações e suas informações.<br>
 2. O usuário clicará no lápis. <br>
-3. O sistema apresenta a tela de edição da avaliação.
-4. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
+3. O sistema apresenta a tela de edição da submissão.
+4. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1, RN5 e RN6)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 5. O usuário clica no botão {Save} para persistir os dados.<br>
 6. O usuário é redirecionado para a listagem de avaliações cadastradas.
 </td></tr>
