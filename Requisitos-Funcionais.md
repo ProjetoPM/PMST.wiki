@@ -55,9 +55,9 @@
 <tr><th>RF45</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC45-Maintain-Assumption-Log">Maintain Assumption Log (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF46</th><td><a href ="https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC46-Type-Chat">Type Chat</td><td>Implementado</td></tr>
 <tr><th>RF47</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC47-Maintain-final-report">Maintain Final Report (Integration)</td><td>Implementado</td></tr>
-<tr><th>RF50</th><td>Maintain Workspace</td><td>Implementado</td></tr>
-<tr><th>RF51</th><td>Maintain Weekly Evaluation</td><td>Implementado</td></tr>
-<tr><th>RF53</th><td>Maintain Weekly Report</td><td>Implementado</td></tr>
+<tr><th>RF50</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC50-Maintain-Workspace">Maintain Workspace</td><td>Implementado</td></tr>
+<tr><th>RF51</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC51-Maintain-Weekly-Evaluation">Maintain Weekly Evaluation</td><td>Implementado</td></tr>
+<tr><th>RF53</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC53-Maintain-Weekly-Report">Maintain Weekly Report</td><td>Implementado</td></tr>
 
 
 
