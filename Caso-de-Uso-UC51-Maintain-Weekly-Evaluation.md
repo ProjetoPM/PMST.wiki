@@ -15,17 +15,23 @@
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td>
 1. O usuário clica em “Weely Evaluation”<br>
-2. O sistema apresenta a tela de cadastro pertencente a “Weekly Evaluation”<br>
-3. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
-4. O usuário clica no botão {Save} para persistir os dados.<br>
+2. O sistema apresenta a tela “Weekly Evaluation”<br>
+3. O usuário clica em "New Evaluation "<br>
+4. O sistema apresenta os campos de preenchimento. <br>
+5. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
+6. O usuário clica no botão {Save} para persistir os dados.<br>
+7. O usuário é redirecionado para a listagem de avaliações cadastradas.
+</td></tr>
+<tr><th>Fluxo Alternativo 1: </th><td>No passo 1 do fluxo principal, caso já exista cadastros de “Weekly Evaluation” , o sistema listará as avaliações e suas informações.
+</td></tr>
+<tr><th>Fluxo Alternativo 2: </th><td>No passo 1 do fluxo principal, caso já exista cadastros de “Weekly Evaluation” , o sistema listará as avaliações e suas informações.<br>
+2. O usuário clicará no lápis. <br>
+3. O sistema apresenta a tela de edição da avaliação.
+4. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
+5. O usuário clica no botão {Save} para persistir os dados.<br>
+6. O usuário é redirecionado para a listagem de avaliações cadastradas.
 </td></tr>
 <tr><th>Fluxo Exceção 1: </th><td>No fluxo principal 4, caso o sistema não valide os campos obrigatórios ou regras de negócio, o sistema deve apresentar mensagem de erro.
-</td></tr>
-<tr><th>Fluxo Alternativo 1: </th><td>No passo 2 do fluxo principal, caso já exista um cadastro de dados na tela  “Project Charter” , o sistema deve apresentar a tela com os campos preenchidos para edição.
-</td></tr>
-<tr><th>Fluxo Alternativo 2: </th><td>O sistema permite gerar um documento do registro gravado na tela “Project Charter” ao clicar no botão {To PDF}.
-</td></tr>
-<tr><th>Fluxo Alternativo 3: </th><td>O sistema permite visualizar uma lista de Stakeholders do projeto ao clicar no botão {View Stakeholder List}
 </td></tr>
 <tr><th>Regras de Negócio: </th><td> RN1
 </td></tr>
