@@ -57,18 +57,13 @@
 <tr><th>RF47</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC47-Maintain-final-report">Maintain Final Report (Integration)</td><td>Implementado</td></tr>
 <tr><th>RF50</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC50-Maintain-Workspace">Maintain Workspace</td><td>Implementado</td></tr>
 <tr><th>RF51</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC51-Maintain-Weekly-Evaluation">Maintain Weekly Evaluation</td><td>Implementado</td></tr>
-<tr><th>RF53</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC53-Maintain-Weekly-Report">Maintain Weekly Report</td><td>Implementado</td></tr>
+<tr><th>RF54</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC54-Maintain-Weekly-Report">Maintain Weekly Report</td><td>Implementado</td></tr>
+<tr><th>RF55</th><td><a href = "https://github.com/ProjetoPM/PMST/wiki/Caso-de-Uso-UC55-Invite-User">Invite User</td><td>Implementado</td></tr>
 
-
-
-
-
-<!-- transversais
 <tr><th>RF39</th><td>Language Choice</td><td>Implementado</td></tr>
-
 <tr><th>RF49</th><td>Feedback to Operations</td><td>Implementado</td></tr>
 <tr><th>RF52</th><td>Character Counter</td><td>Implementado</td></tr>
 <tr><th>RF53</th><td>Retractable Side Menu</td><td>Implementado</td></tr>
- -->
+
 
 </table>
