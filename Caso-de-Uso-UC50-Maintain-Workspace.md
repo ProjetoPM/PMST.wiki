@@ -13,7 +13,7 @@
 <tr><th colspan="2" >Fluxo de Eventos</th></tr>
 <tr><th>Fluxo Principal: </th><td>
 1. O usuário clica em “Workspace”<br>
-2. O sistema apresenta a tela de cadastro pertencente a “Worksapce”<br>
+2. O sistema apresenta a tela de cadastro pertencente a “Workspace”<br>
 3. O usuário preenche os campos solicitados pelo sistema conforme as regras de negócio [[(RN1)|https://github.com/ProjetoPM/PMST/wiki/Regras-de-Negócio]].<br>
 4. O usuário clica no botão {Save} para persistir os dados.<br>
 </td></tr>
