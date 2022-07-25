@@ -31,6 +31,8 @@
 5. O usuário clica no botão {Save} para persistir os dados.<br>
 6. O usuário é redirecionado para a listagem de avaliações cadastradas.
 </td></tr>
+<tr><th>Fluxo Alternativo 3: </th><td>No passo 1 do fluxo principal, caso já exista cadastros de “Weekly Report” , o sistema listará as submissões e o professor poderá avaliar.
+</td></tr>
 <tr><th>Fluxo Exceção 1: </th><td>No fluxo principal 4, caso o sistema não valide os campos obrigatórios ou regras de negócio, o sistema deve apresentar mensagem de erro.
 </td></tr>
 <tr><th>Regras de Negócio: </th><td> RN1
